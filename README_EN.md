@@ -129,12 +129,12 @@ When the script calls a new API domain for the first time, Tampermonkey may ask 
 
 ```mermaid
 flowchart LR
-    A[Open a test page] --> B[Collect questions and options]
-    B --> C[Call the AI API]
-    C --> D[Select the returned options]
-    D --> E{Auto submit?}
-    E -- Yes --> F[Submit and view the result]
-    E -- No --> G[Review and submit manually]
+    A["Open a test page"] --> B["Collect questions and options"]
+    B --> C["Call the AI API"]
+    C --> D["Select the returned options"]
+    D --> E{"Auto submit?"}
+    E -->|Yes| F["Submit and view the result"]
+    E -->|No| G["Review and submit manually"]
 ```
 
 1. Start an online test and wait for the test page to load;
