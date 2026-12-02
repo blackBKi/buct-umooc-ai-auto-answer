@@ -1,0 +1,6 @@
+# Secrets / local API keys
+api-key.txt
+*.key
+.env
+.env.*
+node_modules/

@@ -1,0 +1,10 @@
+# 北化优慕课 AI 自动答题 —— API Key 文件模板
+#
+# 复制本文件为 api-key.txt，在 API_KEY= 后面填写你的 Key。
+# api-key.txt 已在 .gitignore 中排除，不会被提交到仓库。
+#
+# 默认服务：DeepSeek
+# Base URL：https://api.deepseek.com/v1
+# 模型：deepseek-chat
+
+API_KEY=
